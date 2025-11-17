@@ -84,4 +84,6 @@ dependencies {
     implementation ("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.8.0")
     implementation ("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.0")
 
+    // SignalR
+    implementation ("com.microsoft.signalr:signalr:7.0.0")
 }
